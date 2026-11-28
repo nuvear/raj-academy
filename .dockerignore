@@ -1,0 +1,16 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+.manus
+.manus-webdev
+.manus-logs
+*.manus-starter-*
+coverage
+release
+*.zip
+!client/public/resources/decision-workbook.zip
+*.mov
+*.mp4

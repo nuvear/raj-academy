@@ -1,0 +1,17 @@
+# Cloud Build for raj-academy. Substitute _RELEASE_ID when submitting.
+substitutions:
+  _RELEASE_ID: "dev"
+  _BASE_PATH: "/academy"
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --build-arg
+      - BASE_PATH=${_BASE_PATH}
+      - -t
+      - us-central1-docker.pkg.dev/rajagobalan-site/cloud-run-source-deploy/raj-academy:${_RELEASE_ID}
+      - .
+images:
+  - us-central1-docker.pkg.dev/rajagobalan-site/cloud-run-source-deploy/raj-academy:${_RELEASE_ID}
+options:
+  logging: CLOUD_LOGGING_ONLY

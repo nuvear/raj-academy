@@ -1,0 +1,18 @@
+{
+  "source_checkpoint": "440892ca85fe1f54421f74d6430cc05a4d27dd93",
+  "source_files": 217,
+  "excluded": [
+    ".git",
+    ".manus",
+    ".manus-logs",
+    ".manus-webdev",
+    "__pycache__",
+    "coverage",
+    "dist",
+    "node_modules",
+    "release",
+    "secret .env files",
+    "starter metadata",
+    "original reference recording"
+  ]
+}

@@ -1,0 +1,9 @@
+Release verification UTC: 2026-11-27T23:54:55Z
+Node: v22.23.4
+pnpm: 10.18.0
+install exit=0
+types exit=0
+tests exit=0
+build exit=0
+Full-build artifacts: dist/index.js and dist/public/index.html exist
+Verification failed checks: 0

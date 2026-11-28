@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "kind": "add-path",
+  "path": "/academy",
+  "service": "raj-academy",
+  "before": {
+    "project": "rajagobalan-site",
+    "site": "rajagobalan-site",
+    "release": "sites/rajagobalan-site/releases/1790423397666000",
+    "version": "sites/rajagobalan-site/versions/dea28925fcb28160",
+    "config": {
+      "headers": [
+        {
+          "headers": {
+            "Cache-Control": "no-cache, no-store, must-revalidate"
+          },
+          "glob": "**/*.html"
+        }
+      ],
+      "redirects": [
+        {
+          "statusCode": 301,
+          "location": "/haze-agent-demo",
+          "glob": "/Haze-Agent-Demo"
+        },
+        {
+          "statusCode": 301,
+          "location": "/haze-agent-demo",
+          "glob": "/Haze-Agent-Demo/"
+        },
+        {
+          "statusCode": 301,
+          "location": "/en/apps/ai-transformation-command-center",
+          "glob": "/apps/ai-transformation-command-center"
+        },
+        {
+          "statusCode": 301,
+          "location": "/en/apps/ai-transformation-command-center",
+          "glob": "/apps/ai-transformation-command-center/**"
+        },
+        {
+          "statusCode": 301,
+          "location": "/en/apps/ai-transformation-command-center",
+          "glob": "/framework.html"
+        },
+        {
+          "statusCode": 301,
+          "location": "/en/insights/enterprise-ai-reference-guide",
+          "glob": "/enterprise-ai-reference-guide.html"
+        },
+        {
+          "statusCode": 301,
+          "location": "/en/apps/ai-transformation-command-center",
+          "glob": "/ai-transformation-command-center.html"
+        },
+        {
+          "statusCode": 301,
+          "location": "/en/apps/ai-transformation-command-center",
+          "glob": "/deployment-guide.html"
+        }
+      ],
+      "rewrites": [
+        {
+          "glob": "/diary",
+          "run": {
+            "serviceId": "ai-leadership-diary",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "/diary/**",
+          "run": {
+            "serviceId": "ai-leadership-diary",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "/100days",
+          "run": {
+            "serviceId": "hundred-days-diary",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "/100days/**",
+          "run": {
+            "serviceId": "hundred-days-diary",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "/haze-agent-demo",
+          "run": {
+            "serviceId": "haze-agent-demo",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "/haze-agent-demo/**",
+          "run": {
+            "serviceId": "haze-agent-demo",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "/healthy",
+          "run": {
+            "serviceId": "healthy-app",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "/healthy/**",
+          "run": {
+            "serviceId": "healthy-app",
+            "region": "us-central1"
+          }
+        },
+        {
+          "glob": "**",
+          "run": {
+            "serviceId": "kakehashi-app",
+            "region": "us-central1"
+          }
+        }
+      ]
+    },
+    "files": {
+      "/__/firebase/init.js": "bdadccda83fff2be1c31c803dbdd1bab0679cef37eee2e53c6f5d0e85fc04a7a",
+      "/__/firebase/init.json": "4ca27b173937b34468a9c489fa2dccf97d443895ddace4e299110566c9563368",
+      "/images/education/american-campus.jpg": "fc7691cfe2aa3c41b5a4f74feebb58bbabc29845bafc81d864c4aee09095e057",
+      "/images/education/anaheim-building.webp": "f835ad48789f789faaabe2f4913f085228c4a7d2e5a869b7f1bbc4d2f3318a28",
+      "/images/education/madras-entrance.jpg": "a45e514a633351381d9842832aa1e628869062e2697177cf7584c8797b2d1d57",
+      "/images/education/mit.jpg": "75342cfbd22f3196ab3d68c4864f91f4e86bfa0387304280168bead45a679a56",
+      "/images/education/sainik.jpg": "72a88d6cff4be69aa4244a396cf257153b8e5830f2df41eaed2bce6ee4bb638a",
+      "/images/education/shizuoka-campus.jpg": "749843cc7014989142f723af459548cfbba445a5126c829d2554d862cfae87fd",
+      "/images/education/stanford.jpg": "8b5301b76ec9f69820ca48c50eb3c35673990a63261bf35b1d464c36beff999f",
+      "/images/golden-gate.jpg": "b887da9aae54f6222f5db48919b272815c6c0758674ca37f187cd2f1780053e1",
+      "/images/raj-executive-portrait.png": "ad81be5827c1cda16df0b047d6e896f0b8474712e25434412698f6697fd8efc8",
+      "/raj-headshot.png": "f8b23149e066c449a9f2abe0c4ee02b6d877cf84cbc46b6c675c19073f60d6ff"
+    }
+  },
+  "afterConfig": {
+    "headers": [
+      {
+        "headers": {
+          "Cache-Control": "no-cache, no-store, must-revalidate"
+        },
+        "glob": "**/*.html"
+      }
+    ],
+    "redirects": [
+      {
+        "statusCode": 301,
+        "location": "/haze-agent-demo",
+        "glob": "/Haze-Agent-Demo"
+      },
+      {
+        "statusCode": 301,
+        "location": "/haze-agent-demo",
+        "glob": "/Haze-Agent-Demo/"
+      },
+      {
+        "statusCode": 301,
+        "location": "/en/apps/ai-transformation-command-center",
+        "glob": "/apps/ai-transformation-command-center"
+      },
+      {
+        "statusCode": 301,
+        "location": "/en/apps/ai-transformation-command-center",
+        "glob": "/apps/ai-transformation-command-center/**"
+      },
+      {
+        "statusCode": 301,
+        "location": "/en/apps/ai-transformation-command-center",
+        "glob": "/framework.html"
+      },
+      {
+        "statusCode": 301,
+        "location": "/en/insights/enterprise-ai-reference-guide",
+        "glob": "/enterprise-ai-reference-guide.html"
+      },
+      {
+        "statusCode": 301,
+        "location": "/en/apps/ai-transformation-command-center",
+        "glob": "/ai-transformation-command-center.html"
+      },
+      {
+        "statusCode": 301,
+        "location": "/en/apps/ai-transformation-command-center",
+        "glob": "/deployment-guide.html"
+      }
+    ],
+    "rewrites": [
+      {
+        "glob": "/diary",
+        "run": {
+          "serviceId": "ai-leadership-diary",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/diary/**",
+        "run": {
+          "serviceId": "ai-leadership-diary",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/100days",
+        "run": {
+          "serviceId": "hundred-days-diary",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/100days/**",
+        "run": {
+          "serviceId": "hundred-days-diary",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/haze-agent-demo",
+        "run": {
+          "serviceId": "haze-agent-demo",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/haze-agent-demo/**",
+        "run": {
+          "serviceId": "haze-agent-demo",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/healthy",
+        "run": {
+          "serviceId": "healthy-app",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/healthy/**",
+        "run": {
+          "serviceId": "healthy-app",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/academy",
+        "run": {
+          "serviceId": "raj-academy",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "/academy/**",
+        "run": {
+          "serviceId": "raj-academy",
+          "region": "us-central1"
+        }
+      },
+      {
+        "glob": "**",
+        "run": {
+          "serviceId": "kakehashi-app",
+          "region": "us-central1"
+        }
+      }
+    ]
+  }
+}
